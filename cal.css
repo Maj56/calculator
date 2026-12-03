@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #d9e0ee;
+    font-family: Arial, sans-serif;
+    color: #333333;
+
+}
+
+
+.hd{
+font-size: 22px;
+color: rgb(234, 221, 221);
+text-align: center;
+margin-bottom: 5px;
+padding-top:5px
+}
+
+.container {
+margin: 0;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+padding: 12px;
+}
+
+.card{
+width: 100%;
+max-width: 385.5px;
+background-color: rgb(150, 129, 129);
+border-radius: 12px;
+padding: 22;
+box-shadow:0 4px 14px rgb(102, 86, 86);
+
+
+}
+
+
+.out{
+width: 100%;
+max-width: 374.8px;
+margin-bottom: 10px;
+padding: 20px;
+margin: 5px;
+color: rgb(103, 89, 64);
+border-color: rgb(107, 91, 60)
+}
+
+.d{
+width: 100%;
+
+}
+
+.one{
+width: 10%;
+padding: 25px;
+max-width: 400px;
+margin-bottom: 5px;
+margin-left: 5px;
+margin-right: 2px;
+border-color: rgb(107, 91, 60)
+}
+.two{
+padding: 25px;
+width: 47.53%;
+margin-left: 6.5px;
+border-color: rgb(107, 91, 60)
+
+}
+.three{
+padding-left: 2px;
+padding-top: 25px;
+padding-bottom: 25px;
+width: 13.7%;
+margin-left: 5px;
+border-color: rgb(107, 91, 60);
+
+}
